@@ -1,4 +1,4 @@
-# Categories
+# I. Categories
 
 Excel cell value format is rich and organized based on a category with details in some cases.
 
@@ -18,7 +18,7 @@ Percentage | double        | percentage number or decimal, like 10% | no
 Fraction   | double        | Number fraction like 2/3 | no
 Scientific | double        | scientific number like 12E03  | no 
 
-# General Category
+# II. General Category
 
 The General categorie has one case, the General cell value format.
 It's a basic string. It's the default format.
@@ -28,7 +28,11 @@ Built-in code | Code | Example
 :--           | :--  | :--  
 0             | General0 | Hello
 
-# DateTime Category
+# III. Text Category
+
+TODO: TBD
+
+# IV. DateTime Category
 
 The DateTime category is a more complex one. It has many details cases.
 
