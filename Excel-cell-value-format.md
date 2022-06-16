@@ -24,11 +24,19 @@ The General categorie has one case, the General cell value format.
 It's a basic string. It's the default format.
 
 
-Built-in code | Code | 
-:--           | :--    
-0             | General0
+Built-in code | Code | Example
+:--           | :--  | :--  
+0             | General0 | Hello
 
 # DateTime Category
+
+The DateTime category is a more complex one. It has many details cases.
+
+Built-in code | SubCode         | format to set | Example       | format structure
+:--           | :--             | :--           | :--           | :--
+14            | DateShort14     | -             | 25/03/2022    |  dd/MM/YYYYY
+21            | Time21_hh_mm_ss | -             | 12:04:55      |  hh:mm:ss
+
 
 
 
