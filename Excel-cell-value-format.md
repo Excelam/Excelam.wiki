@@ -45,8 +45,8 @@ The Decimal category represent a double value. It has many different cases defin
 
 Built-in code | SubCode         | dec count | format to set | Example       | output format
 :--           | :--             | :--       | :--           | :--           | :--
-2             | Decimal2        | 2             | 25/03/2022    |  dd/MM/YYYYY
-4             | Decimal4BlankThousandSep| 2        | 120 000,50    | 12:04:55      |  hh:mm:ss
+2             | Decimal2        | 2         | -             | 25,88         |  
+4             | Decimal4BlankThousandSep| 2 | -             | 120 000,50    |  
 
 
 # VI. DateTime Category
@@ -65,4 +65,4 @@ Built-in code | SubCode         | format to set | Example       | output format
 TODO: TBD
 
 
-TODO:
+
