@@ -43,6 +43,18 @@ Built-in code | Code | Example
 
 The Decimal category represent a double value. It has many different cases defined by a SubCode.
 
+A decimal in Excel is defined by:
+
+- SubCode, is a DecimalCode
+
+- Decimal count after the dot
+
+- Has thousand separator
+
+- Negative option representation
+
+TBD: update the table
+
 Built-in code | SubCode         | dec count | format to set | Example       | output format
 :--           | :--             | :--       | :--           | :--           | :--
 2             | Decimal2        | 2         | -             | 25,88         |  
